@@ -1,71 +1,38 @@
-# Aten. Docentes UTP 📚👨‍🏫  
-**Autor:** *Andersson Jaren Flores Ruiz* 🧑‍💻  
-**Carrera:** *Ingeniería de Sistemas* 🎓  
+# 📚 Sistema de Atención a Docentes — UTP (PHP)
+
+Aplicación web en **PHP** para la gestión de atención y reservas de citas para docentes, con autenticación de usuarios, registro, recuperación de contraseña y panel de solicitudes.
 
 ---
 
-## 📌 Sobre el proyecto
-**Aten. Docentes UTP** es una aplicación web orientada a apoyar la **atención/gestión** relacionada a docentes, centralizando información y facilitando el acceso a funcionalidades mediante una interfaz clara y práctica. 🌐✅
+## 🏗️ Flujo de la Aplicación
 
----
+```mermaid
+flowchart LR
+    A[Login.php / Registro.html] --> B[Principal.php<br/>Panel Principal]
+    B --> C[Formulario.php<br/>Registro de Reserva]
+    C --> D[actionFormulario.php<br/>Persistencia]
+    B --> E[CerrarSesion.php]
+```
 
-## ✅ ¿Qué encontrarás aquí?
-- 🧾 Formularios y módulos para registrar/consultar información
-- 🔎 Búsqueda y visualización de datos
-- 🗂️ Organización de contenido de manera estructurada
-- 🎨 Interfaz con estilos en **CSS**
-- 🧠 Lógica y procesos del lado del servidor con **PHP**
-- ⚡ Interactividad y validaciones con **JavaScript**
-- 🧱 Estructura base con **HTML**
+## ✨ Funcionalidades Principales
+- **Gestión de usuarios:** Inicio de sesión (`Login.php`), registro (`registro.php`), recuperación de acceso (`Contraseña.php`) y cierre de sesión seguro (`CerrarSesion.php`).
+- **Módulo de reservas y atención:** Formulario de registro de solicitudes (`Formulario.php` y `actionFormulario.php`) con almacenamiento estructurado.
+- **Interfaz web:** Maquetación en **HTML5 y CSS3** con recursos gráficos integrados.
 
----
+## 🛠️ Stack Técnico
+`PHP` · `HTML5` · `CSS3` · `Sesiones HTTP` · `XAMPP / Apache`
 
-## 🛠️ Tecnologías usadas
-- 🐘 **PHP** (principal)
-- 🎨 **CSS**
-- 🟨 **JavaScript**
-- 🧱 **HTML**
-- 🧩 **Hack** (archivos adicionales dentro del repo)
+## ⚙️ Ejecución Local (XAMPP)
 
----
-
-## 🚀 Cómo ejecutar el proyecto
-
-### ✅ Requisitos
-- Tener instalado un entorno con:
-  - 🐘 **PHP**
-  - 🌐 **Servidor web** (Apache / Nginx)
-- (Recomendado) **XAMPP / Laragon / WAMP** para correrlo fácil en local
-- Si usa base de datos: **MySQL/MariaDB** (según tu configuración)
-
----
-
-### 1️⃣ Clonar el repositorio
 ```bash
+# 1. Clonar dentro de la carpeta htdocs de XAMPP
 git clone https://github.com/Ander-2oo5/Aten.Doscentes_UTP.git
-cd Aten.Doscentes_UTP
+
+# 2. Iniciar Apache desde el Panel de Control de XAMPP
+# 3. Abrir en el navegador:
+# http://localhost/Aten.Doscentes_UTP/Login.php
 ```
-
-### 2️⃣ Ejecutarlo en local (modo clásico con XAMPP/Laragon)
-1. Copia la carpeta del proyecto dentro de tu servidor (por ejemplo en XAMPP):
-   - `C:\xampp\htdocs\Aten.Doscentes_UTP`
-2. Inicia **Apache** (y **MySQL** si aplica) desde el panel de XAMPP.
-3. Abre en tu navegador:
-```text
-http://localhost/Aten.Doscentes_UTP
-```
-
-### 3️⃣ Base de datos (si aplica)
-- Importa el archivo `.sql` si existe en el proyecto (por ejemplo en una carpeta `database/` o `sql/`).
-- Configura el archivo de conexión (`config.php`, `db.php`, `conexion.php`, etc.) con tus credenciales:
-  - host, usuario, contraseña, nombre de BD
-
----
 
 ## 👤 Autor
-**Andersson Jaren Flores Ruiz** 🧑‍💻  
-*Ingeniería de Sistemas* 🎓  
-
----
-
-⭐ *Hecho con dedicación por* **Andersson Jaren Flores Ruiz**.
+**Andersson Jaren Flores Ruiz** — Egresado de Ingeniería de Sistemas | Full Stack Developer & Data Analyst  
+🌐 [andersonfloresruiz.vercel.app](https://andersonfloresruiz.vercel.app) · 🐙 [github.com/Ander-2oo5](https://github.com/Ander-2oo5)
